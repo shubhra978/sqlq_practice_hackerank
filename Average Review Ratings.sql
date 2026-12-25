@@ -1,3 +1,4 @@
+/*using cte*/ 
 with grouped_month_avg_rev as 
 (SELECT 
 extract('month' from submit_date) as mth,
